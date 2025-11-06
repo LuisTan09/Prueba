@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: radial-gradient(circle at center, #021428 0%, #000814 100%);
+            color: #00e0ff;
+            font-family: 'Consolas', 'Segoe UI', monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        h1 {
+            font-size: 3rem;
+            text-shadow: 0 0 20px #00e0ff;
+            animation: pulse 2s infinite;
+        }
+        p {
+            font-size: 1.2rem;
+            color: #8ee7ff;
+        }
+        @keyframes pulse {
+            0% { text-shadow: 0 0 10px #00e0ff; }
+            50% { text-shadow: 0 0 25px #00e0ff; }
+            100% { text-shadow: 0 0 10px #00e0ff; }
+        }
+        .loader {
+            border: 3px solid rgba(0,224,255,0.2);
+            border-top: 3px solid #00e0ff;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            animation: spin 1.5s linear infinite;
+            margin-top: 30px;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <h1>🧠 NEXUS Core Online</h1>
+    <p>Bienvenido, Luis. El núcleo está operativo.</p>
+    <div class="loader"></div>
+</body>
+</html>
